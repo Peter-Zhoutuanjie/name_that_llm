@@ -5,4 +5,5 @@ __pycache__/
 kaggle.json
 data/
 outputs/
+models/
 
