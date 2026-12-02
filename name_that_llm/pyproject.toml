@@ -1,0 +1,8 @@
+[project]
+name = "name_that_llm"
+version = "0.1.0"
+description = "Python workspace for the Name That LLM Kaggle competition"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["kaggle==2.2.5", "six>=1.17"]
+
