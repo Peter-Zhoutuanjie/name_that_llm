@@ -1,0 +1,91 @@
+{
+  "repo": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "sources": {
+    "sentence_bert_config.json": "existing project file",
+    "special_tokens_map.json": "existing project file",
+    "config_sentence_transformers.json": "existing project file",
+    "1_Pooling/config.json": "existing project file",
+    "modules.json": "existing project file",
+    "tokenizer_config.json": "existing project file",
+    "config.json": "existing project file",
+    "README.md": "existing project file",
+    "vocab.txt": "existing project file",
+    "tokenizer.json": "existing project file",
+    "model.safetensors": "existing project file"
+  },
+  "files": [
+    {
+      "type": "file",
+      "oid": "d1514c3162bbe87b343f565fadc62e6c06f04f03",
+      "size": 190,
+      "path": "1_Pooling/config.json"
+    },
+    {
+      "type": "file",
+      "oid": "44af2e3b0fa3a0b6239e48422972bf755f28fde0",
+      "size": 10502,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00",
+      "size": 612,
+      "path": "config.json"
+    },
+    {
+      "type": "file",
+      "oid": "fd1b291129c607e5d49799f87cb219b27f98acdf",
+      "size": 116,
+      "path": "config_sentence_transformers.json"
+    },
+    {
+      "type": "file",
+      "oid": "d49eff1e4a6f0e3ba5069f21c6d20aad156dd2c9",
+      "size": 90868376,
+      "lfs": {
+        "oid": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "size": 90868376,
+        "pointerSize": 133
+      },
+      "xetHash": "789fdf16a3e59f4fbfb6002967ecee539a198dadb5be74ca549aa7dc9b1b55fb",
+      "path": "model.safetensors"
+    },
+    {
+      "type": "file",
+      "oid": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+      "size": 349,
+      "path": "modules.json"
+    },
+    {
+      "type": "file",
+      "oid": "59d594003bf59880a884c574bf88ef7555bb0202",
+      "size": 53,
+      "path": "sentence_bert_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+      "size": 112,
+      "path": "special_tokens_map.json"
+    },
+    {
+      "type": "file",
+      "oid": "cb202bfe2e3c98645018a6d12f182a434c9d3e02",
+      "size": 466247,
+      "path": "tokenizer.json"
+    },
+    {
+      "type": "file",
+      "oid": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0",
+      "size": 350,
+      "path": "tokenizer_config.json"
+    },
+    {
+      "type": "file",
+      "oid": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "size": 231508,
+      "path": "vocab.txt"
+    }
+  ]
+}
